@@ -9,3 +9,10 @@ Flutter mobile client for the Eunomia project management & issue tracking platfo
 - 103022400013 — Muhammad Ezra Firsyabani N.
 - 103022400100 — Tiansen Tallane
 - 103022400142 — Muhammad Nabil Gitaro
+
+## Tech Stack
+
+- Flutter
+- GetX
+- Firebase Cloud Messaging
+- REST API
