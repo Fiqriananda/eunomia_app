@@ -33,3 +33,11 @@ Flutter mobile client for the Eunomia project management & issue tracking platfo
 1. Install dependencies: `flutter pub get`
 2. Run the app: `flutter run`
 3. Build release APK: `flutter build apk --release`
+
+## Project Structure
+
+- `lib/app/core` — theme tokens and SVG icons
+- `lib/app/data` — data models, API client, and notification service
+- `lib/app/modules` — GetX feature modules (bindings, controllers, views)
+- `lib/app/routes` — named routes and page bindings
+- `lib/app/widgets` — shared UI components and bottom sheets
