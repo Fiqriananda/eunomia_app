@@ -27,3 +27,9 @@ Flutter mobile client for the Eunomia project management & issue tracking platfo
 - Cycles (Sprints, Workspace Members, and Trash)
 - Profile Settings with WhatsApp Reminders
 - Admin Performance Indicators
+
+## Getting Started
+
+1. Install dependencies: `flutter pub get`
+2. Run the app: `flutter run`
+3. Build release APK: `flutter build apk --release`
