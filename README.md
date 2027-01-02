@@ -16,3 +16,14 @@ Flutter mobile client for the Eunomia project management & issue tracking platfo
 - GetX
 - Firebase Cloud Messaging
 - REST API
+
+## Features
+
+- Authentication (Sign In and Register)
+- Dashboard Overview and Workspace Switcher
+- Tasks and Issues (List View and Kanban Board)
+- Task Detail with Subtasks, Comments, Mentions, and Reactions
+- Inbox Notifications with Firebase Cloud Messaging
+- Cycles (Sprints, Workspace Members, and Trash)
+- Profile Settings with WhatsApp Reminders
+- Admin Performance Indicators
